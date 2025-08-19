@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "MiloSays",
+    "slug": "milo-says",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "newArchEnabled": true
+          },
+          "android": {
+            "newArchEnabled": true
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "TODO"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.outer.milosays",
+      "icon": "./assets/favicon.png",
+      "newArchEnabled": true
+    },
+    "android": {
+      "newArchEnabled": true,
+      "package": "com.outer.milosays"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# React Native
+ios/build/
+ios/Pods/
+ios/Podfile.lock
+ios/Podfile.local*
+android/.gradle/
+android/app/build/
+android/build/
+*.keystore
+*.jks
+*.iml
+*.apk
+*.aar
+*.dex
+*.class
+*.jar
+*.war
+*.ear
+
+# Xcode
+*.xcworkspace
+*.xcuserdata/
+*.xcuserstate
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcworkspace/contents.xcworkspacedata
+
+# VSCode
+.vscode/
+.history/
+*.code-workspace
+
+# Logs
+*.log
+logs
+*.pid
+*.seed
+*.pid.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+.npm/
+.expo/
+.expo-shared/
+dist
